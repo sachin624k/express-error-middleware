@@ -1,6 +1,6 @@
 # Express Error Handling Middleware
 
-A simple Express.js API demonstrating custom error handling middleware and token-based route protection.
+A simple ExpressError.js API demonstrating custom error handling middleware and token-based route protection.
 
 ## Features
 
